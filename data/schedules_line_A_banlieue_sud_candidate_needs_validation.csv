@@ -1,0 +1,7 @@
+line,season,direction,train_number,station_order,station,time,valid_from,valid_to,service_code
+A,hiver_2025_2026,Tunis→Erriadh,101,1,Tunis Ville,04:35,2025-09-01,2026-06-30,all
+A,hiver_2025_2026,Tunis→Erriadh,101,2,Rades,04:44,2025-09-01,2026-06-30,all
+A,hiver_2025_2026,Tunis→Erriadh,101,3,Ezzahra,04:51,2025-09-01,2026-06-30,all
+A,hiver_2025_2026,Tunis→Erriadh,101,4,Hammam Lif,04:55,2025-09-01,2026-06-30,all
+A,hiver_2025_2026,Tunis→Erriadh,101,5,Borj Cedria,05:08,2025-09-01,2026-06-30,all
+A,hiver_2025_2026,Tunis→Erriadh,101,6,Erriadh,05:25,2025-09-01,2026-06-30,all

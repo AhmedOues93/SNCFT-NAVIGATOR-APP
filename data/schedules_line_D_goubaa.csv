@@ -1,0 +1,500 @@
+line,season,direction,train_number,station_order,station,time,valid_from,valid_to,service_code
+D,hiver_2025_2026,Tunis→Goubaa,601,1,Tunis,04:25,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,601,2,Sayda Manoubia,04:29,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,601,3,Mellassine,04:32,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,601,4,Erraoudha,04:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,601,5,Le Bardo,04:40,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,601,6,El Bortal,04:45,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,601,7,Manouba,04:47,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,601,8,Les Oranges,04:49,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,601,9,Goubaa,04:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,601,10,Goubaa Ville,04:56,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,603,1,Tunis,05:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,603,2,Sayda Manoubia,05:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,603,3,Mellassine,05:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,603,4,Erraoudha,05:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,603,5,Le Bardo,05:45,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,603,6,El Bortal,05:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,603,7,Manouba,05:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,603,8,Les Oranges,05:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,603,9,Goubaa,05:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,603,10,Goubaa Ville,06:01,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,605,1,Tunis,06:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,605,2,Sayda Manoubia,06:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,605,3,Mellassine,06:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,605,4,Erraoudha,06:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,605,5,Le Bardo,06:25,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,605,6,El Bortal,06:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,605,7,Manouba,06:32,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,605,8,Les Oranges,06:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,605,9,Goubaa,06:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,605,10,Goubaa Ville,06:41,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,607,1,Tunis,06:45,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,607,2,Sayda Manoubia,06:49,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,607,3,Mellassine,06:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,607,4,Erraoudha,06:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,607,5,Le Bardo,07:00,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,607,6,El Bortal,07:05,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,607,7,Manouba,07:07,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,607,8,Les Oranges,07:09,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,607,9,Goubaa,07:12,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,607,10,Goubaa Ville,07:16,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,609,1,Tunis,07:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,609,2,Sayda Manoubia,07:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,609,3,Mellassine,07:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,609,4,Erraoudha,07:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,609,5,Le Bardo,07:45,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,609,6,El Bortal,07:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,609,7,Manouba,07:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,609,8,Les Oranges,07:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,609,9,Goubaa,07:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,609,10,Goubaa Ville,08:01,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,611,1,Tunis,08:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,611,2,Sayda Manoubia,08:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,611,3,Mellassine,08:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,611,4,Erraoudha,08:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,611,5,Le Bardo,08:25,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,611,6,El Bortal,08:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,611,7,Manouba,08:32,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,611,8,Les Oranges,08:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,611,9,Goubaa,08:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,611,10,Goubaa Ville,08:41,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,613,1,Tunis,08:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,613,2,Sayda Manoubia,08:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,613,3,Mellassine,08:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,613,4,Erraoudha,08:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,613,5,Le Bardo,09:05,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,613,6,El Bortal,09:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,613,7,Manouba,09:12,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,613,8,Les Oranges,09:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,613,9,Goubaa,09:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,613,10,Goubaa Ville,09:21,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,615,1,Tunis,09:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,615,2,Sayda Manoubia,09:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,615,3,Mellassine,09:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,615,4,Erraoudha,09:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,615,5,Le Bardo,09:45,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,615,6,El Bortal,09:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,615,7,Manouba,09:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,615,8,Les Oranges,09:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,615,9,Goubaa,09:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,615,10,Goubaa Ville,10:01,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,617,1,Tunis,10:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,617,2,Sayda Manoubia,10:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,617,3,Mellassine,10:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,617,4,Erraoudha,10:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,617,5,Le Bardo,10:25,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,617,6,El Bortal,10:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,617,7,Manouba,10:32,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,617,8,Les Oranges,10:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,617,9,Goubaa,10:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,617,10,Goubaa Ville,10:41,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,619,1,Tunis,10:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,619,2,Sayda Manoubia,10:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,619,3,Mellassine,10:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,619,4,Erraoudha,10:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,619,5,Le Bardo,11:05,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,619,6,El Bortal,11:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,619,7,Manouba,11:12,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,619,8,Les Oranges,11:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,619,9,Goubaa,11:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,619,10,Goubaa Ville,11:21,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,621,1,Tunis,11:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,621,2,Sayda Manoubia,11:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,621,3,Mellassine,11:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,621,4,Erraoudha,11:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,621,5,Le Bardo,11:45,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,621,6,El Bortal,11:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,621,7,Manouba,11:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,621,8,Les Oranges,11:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,621,9,Goubaa,11:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,621,10,Goubaa Ville,12:01,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,623,1,Tunis,12:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,623,2,Sayda Manoubia,12:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,623,3,Mellassine,12:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,623,4,Erraoudha,12:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,623,5,Le Bardo,12:25,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,623,6,El Bortal,12:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,623,7,Manouba,12:32,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,623,8,Les Oranges,12:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,623,9,Goubaa,12:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,623,10,Goubaa Ville,12:41,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,625,1,Tunis,12:45,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,625,2,Sayda Manoubia,12:49,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,625,3,Mellassine,12:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,625,4,Erraoudha,12:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,625,5,Le Bardo,13:00,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,625,6,El Bortal,13:05,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,625,7,Manouba,13:07,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,625,8,Les Oranges,13:09,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,625,9,Goubaa,13:12,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,625,10,Goubaa Ville,13:16,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,627,1,Tunis,13:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,627,2,Sayda Manoubia,13:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,627,3,Mellassine,13:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,627,4,Erraoudha,13:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,627,5,Le Bardo,13:45,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,627,6,El Bortal,13:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,627,7,Manouba,13:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,627,8,Les Oranges,13:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,627,9,Goubaa,13:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,627,10,Goubaa Ville,14:01,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,629,1,Tunis,14:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,629,2,Sayda Manoubia,14:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,629,3,Mellassine,14:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,629,4,Erraoudha,14:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,629,5,Le Bardo,14:25,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,629,6,El Bortal,14:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,629,7,Manouba,14:32,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,629,8,Les Oranges,14:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,629,9,Goubaa,14:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,629,10,Goubaa Ville,14:41,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,631,1,Tunis,14:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,631,2,Sayda Manoubia,14:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,631,3,Mellassine,14:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,631,4,Erraoudha,14:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,631,5,Le Bardo,15:05,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,631,6,El Bortal,15:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,631,7,Manouba,15:12,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,631,8,Les Oranges,15:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,631,9,Goubaa,15:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,631,10,Goubaa Ville,15:21,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,633,1,Tunis,15:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,633,2,Sayda Manoubia,15:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,633,3,Mellassine,15:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,633,4,Erraoudha,15:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,633,5,Le Bardo,15:45,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,633,6,El Bortal,15:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,633,7,Manouba,15:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,633,8,Les Oranges,15:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,633,9,Goubaa,15:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,633,10,Goubaa Ville,16:01,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,635,1,Tunis,16:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,635,2,Sayda Manoubia,16:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,635,3,Mellassine,16:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,635,4,Erraoudha,16:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,635,5,Le Bardo,16:25,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,635,6,El Bortal,16:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,635,7,Manouba,16:32,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,635,8,Les Oranges,16:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,635,9,Goubaa,16:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,635,10,Goubaa Ville,16:41,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,637,1,Tunis,16:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,637,2,Sayda Manoubia,16:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,637,3,Mellassine,16:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,637,4,Erraoudha,16:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,637,5,Le Bardo,17:05,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,637,6,El Bortal,17:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,637,7,Manouba,17:12,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,637,8,Les Oranges,17:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,637,9,Goubaa,17:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,637,10,Goubaa Ville,17:21,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,639,1,Tunis,17:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,639,2,Sayda Manoubia,17:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,639,3,Mellassine,17:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,639,4,Erraoudha,17:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,639,5,Le Bardo,17:45,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,639,6,El Bortal,17:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,639,7,Manouba,17:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,639,8,Les Oranges,17:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,639,9,Goubaa,17:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,639,10,Goubaa Ville,18:01,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,641,1,Tunis,18:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,641,2,Sayda Manoubia,18:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,641,3,Mellassine,18:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,641,4,Erraoudha,18:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,641,5,Le Bardo,18:25,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,641,6,El Bortal,18:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,641,7,Manouba,18:32,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,641,8,Les Oranges,18:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,641,9,Goubaa,18:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,641,10,Goubaa Ville,18:41,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,643,1,Tunis,18:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,643,2,Sayda Manoubia,18:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,643,3,Mellassine,18:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,643,4,Erraoudha,18:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,643,5,Le Bardo,19:05,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,643,6,El Bortal,19:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,643,7,Manouba,19:12,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,643,8,Les Oranges,19:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,643,9,Goubaa,19:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,643,10,Goubaa Ville,19:21,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,645,1,Tunis,19:35,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,645,2,Sayda Manoubia,19:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,645,3,Mellassine,19:42,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,645,4,Erraoudha,19:44,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,645,5,Le Bardo,19:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,645,6,El Bortal,19:55,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,645,7,Manouba,19:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,645,8,Les Oranges,19:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,645,9,Goubaa,20:02,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,645,10,Goubaa Ville,20:06,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,647,1,Tunis,20:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,647,2,Sayda Manoubia,20:14,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,647,3,Mellassine,20:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,647,4,Erraoudha,20:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,647,5,Le Bardo,20:25,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,647,6,El Bortal,20:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,647,7,Manouba,20:32,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,647,8,Les Oranges,20:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,647,9,Goubaa,20:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,647,10,Goubaa Ville,20:41,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,649,1,Tunis,20:35,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,649,2,Sayda Manoubia,20:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,649,3,Mellassine,20:42,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,649,4,Erraoudha,20:44,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,649,5,Le Bardo,20:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,649,6,El Bortal,20:55,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,649,7,Manouba,20:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,649,8,Les Oranges,20:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,649,9,Goubaa,21:02,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Tunis→Goubaa,649,10,Goubaa Ville,21:06,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,602,2,Goubaa,05:00,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,602,3,Les Oranges,05:02,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,602,4,Manouba,05:05,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,602,5,El Bortal,05:07,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,602,6,Le Bardo,05:12,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,602,7,Erraoudha,05:18,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,602,8,Mellassine,05:20,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,602,9,Sayda Manoubia,05:22,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,602,10,Tunis,05:26,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,604,1,Goubaa Ville,05:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,604,2,Goubaa,05:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,604,3,Les Oranges,05:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,604,4,Manouba,05:42,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,604,5,El Bortal,05:44,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,604,6,Le Bardo,05:49,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,604,7,Erraoudha,05:55,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,604,8,Mellassine,05:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,604,9,Sayda Manoubia,05:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,604,10,Tunis,06:03,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,606,1,Goubaa Ville,06:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,606,2,Goubaa,06:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,606,3,Les Oranges,06:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,606,4,Manouba,06:22,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,606,5,El Bortal,06:24,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,606,6,Le Bardo,06:29,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,606,7,Erraoudha,06:35,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,606,8,Mellassine,06:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,606,9,Sayda Manoubia,06:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,606,10,Tunis,06:43,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,608,1,Goubaa Ville,06:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,608,2,Goubaa,06:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,608,3,Les Oranges,06:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,608,4,Manouba,07:02,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,608,5,El Bortal,07:04,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,608,6,Le Bardo,07:09,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,608,7,Erraoudha,07:15,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,608,8,Mellassine,07:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,608,9,Sayda Manoubia,07:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,608,10,Tunis,07:23,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,610,1,Goubaa Ville,07:25,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,610,2,Goubaa,07:32,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,610,3,Les Oranges,07:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,610,4,Manouba,07:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,610,5,El Bortal,07:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,610,6,Le Bardo,07:44,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,610,7,Erraoudha,07:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,610,8,Mellassine,07:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,610,9,Sayda Manoubia,07:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,610,10,Tunis,07:58,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,612,1,Goubaa Ville,08:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,612,2,Goubaa,08:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,612,3,Les Oranges,08:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,612,4,Manouba,08:22,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,612,5,El Bortal,08:24,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,612,6,Le Bardo,08:29,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,612,7,Erraoudha,08:35,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,612,8,Mellassine,08:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,612,9,Sayda Manoubia,08:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,612,10,Tunis,08:43,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,614,1,Goubaa Ville,08:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,614,2,Goubaa,08:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,614,3,Les Oranges,08:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,614,4,Manouba,09:02,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,614,5,El Bortal,09:04,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,614,6,Le Bardo,09:09,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,614,7,Erraoudha,09:15,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,614,8,Mellassine,09:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,614,9,Sayda Manoubia,09:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,614,10,Tunis,09:23,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,616,1,Goubaa Ville,09:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,616,2,Goubaa,09:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,616,3,Les Oranges,09:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,616,4,Manouba,09:42,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,616,5,El Bortal,09:44,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,616,6,Le Bardo,09:49,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,616,7,Erraoudha,09:55,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,616,8,Mellassine,09:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,616,9,Sayda Manoubia,09:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,616,10,Tunis,10:03,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,618,1,Goubaa Ville,10:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,618,2,Goubaa,10:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,618,3,Les Oranges,10:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,618,4,Manouba,10:22,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,618,5,El Bortal,10:24,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,618,6,Le Bardo,10:29,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,618,7,Erraoudha,10:35,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,618,8,Mellassine,10:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,618,9,Sayda Manoubia,10:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,618,10,Tunis,10:43,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,620,1,Goubaa Ville,10:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,620,2,Goubaa,10:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,620,3,Les Oranges,10:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,620,4,Manouba,11:02,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,620,5,El Bortal,11:04,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,620,6,Le Bardo,11:09,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,620,7,Erraoudha,11:15,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,620,8,Mellassine,11:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,620,9,Sayda Manoubia,11:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,620,10,Tunis,11:23,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,622,1,Goubaa Ville,11:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,622,2,Goubaa,11:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,622,3,Les Oranges,11:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,622,4,Manouba,11:42,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,622,5,El Bortal,11:44,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,622,6,Le Bardo,11:49,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,622,7,Erraoudha,11:55,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,622,8,Mellassine,11:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,622,9,Sayda Manoubia,11:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,622,10,Tunis,12:03,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,624,1,Goubaa Ville,12:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,624,2,Goubaa,12:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,624,3,Les Oranges,12:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,624,4,Manouba,12:22,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,624,5,El Bortal,12:24,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,624,6,Le Bardo,12:29,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,624,7,Erraoudha,12:35,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,624,8,Mellassine,12:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,624,9,Sayda Manoubia,12:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,624,10,Tunis,12:43,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,626,1,Goubaa Ville,12:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,626,2,Goubaa,12:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,626,3,Les Oranges,12:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,626,4,Manouba,13:02,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,626,5,El Bortal,13:04,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,626,6,Le Bardo,13:09,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,626,7,Erraoudha,13:15,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,626,8,Mellassine,13:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,626,9,Sayda Manoubia,13:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,626,10,Tunis,13:23,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,628,1,Goubaa Ville,13:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,628,2,Goubaa,13:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,628,3,Les Oranges,13:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,628,4,Manouba,13:42,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,628,5,El Bortal,13:44,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,628,6,Le Bardo,13:49,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,628,7,Erraoudha,13:55,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,628,8,Mellassine,13:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,628,9,Sayda Manoubia,13:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,628,10,Tunis,14:03,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,630,1,Goubaa Ville,14:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,630,2,Goubaa,14:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,630,3,Les Oranges,14:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,630,4,Manouba,14:22,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,630,5,El Bortal,14:24,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,630,6,Le Bardo,14:29,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,630,7,Erraoudha,14:35,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,630,8,Mellassine,14:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,630,9,Sayda Manoubia,14:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,630,10,Tunis,14:43,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,632,1,Goubaa Ville,14:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,632,2,Goubaa,14:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,632,3,Les Oranges,14:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,632,4,Manouba,15:02,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,632,5,El Bortal,15:04,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,632,6,Le Bardo,15:09,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,632,7,Erraoudha,15:15,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,632,8,Mellassine,15:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,632,9,Sayda Manoubia,15:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,632,10,Tunis,15:23,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,634,1,Goubaa Ville,15:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,634,2,Goubaa,15:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,634,3,Les Oranges,15:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,634,4,Manouba,15:42,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,634,5,El Bortal,15:44,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,634,6,Le Bardo,15:49,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,634,7,Erraoudha,15:55,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,634,8,Mellassine,15:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,634,9,Sayda Manoubia,15:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,634,10,Tunis,16:03,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,636,1,Goubaa Ville,16:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,636,2,Goubaa,16:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,636,3,Les Oranges,16:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,636,4,Manouba,16:22,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,636,5,El Bortal,16:24,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,636,6,Le Bardo,16:29,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,636,7,Erraoudha,16:35,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,636,8,Mellassine,16:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,636,9,Sayda Manoubia,16:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,636,10,Tunis,16:43,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,638,1,Goubaa Ville,16:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,638,2,Goubaa,16:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,638,3,Les Oranges,16:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,638,4,Manouba,17:02,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,638,5,El Bortal,17:04,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,638,6,Le Bardo,17:09,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,638,7,Erraoudha,17:15,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,638,8,Mellassine,17:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,638,9,Sayda Manoubia,17:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,638,10,Tunis,17:23,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,640,1,Goubaa Ville,17:30,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,640,2,Goubaa,17:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,640,3,Les Oranges,17:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,640,4,Manouba,17:42,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,640,5,El Bortal,17:44,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,640,6,Le Bardo,17:49,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,640,7,Erraoudha,17:55,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,640,8,Mellassine,17:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,640,9,Sayda Manoubia,17:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,640,10,Tunis,18:03,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,642,1,Goubaa Ville,18:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,642,2,Goubaa,18:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,642,3,Les Oranges,18:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,642,4,Manouba,18:22,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,642,5,El Bortal,18:24,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,642,6,Le Bardo,18:29,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,642,7,Erraoudha,18:35,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,642,8,Mellassine,18:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,642,9,Sayda Manoubia,18:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,642,10,Tunis,18:43,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,644,1,Goubaa Ville,18:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,644,2,Goubaa,18:57,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,644,3,Les Oranges,18:59,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,644,4,Manouba,19:02,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,644,5,El Bortal,19:04,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,644,6,Le Bardo,19:09,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,644,7,Erraoudha,19:15,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,644,8,Mellassine,19:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,644,9,Sayda Manoubia,19:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,644,10,Tunis,19:23,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,646,1,Goubaa Ville,19:25,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,646,2,Goubaa,19:32,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,646,3,Les Oranges,19:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,646,4,Manouba,19:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,646,5,El Bortal,19:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,646,6,Le Bardo,19:44,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,646,7,Erraoudha,19:50,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,646,8,Mellassine,19:52,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,646,9,Sayda Manoubia,19:54,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,646,10,Tunis,19:58,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,648,1,Goubaa Ville,20:15,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,648,2,Goubaa,20:22,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,648,3,Les Oranges,20:24,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,648,4,Manouba,20:27,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,648,5,El Bortal,20:29,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,648,6,Le Bardo,20:34,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,648,7,Erraoudha,20:40,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,648,8,Mellassine,20:42,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,648,9,Sayda Manoubia,20:44,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,648,10,Tunis,20:48,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,650,1,Goubaa Ville,21:10,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,650,2,Goubaa,21:17,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,650,3,Les Oranges,21:19,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,650,4,Manouba,21:22,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,650,5,El Bortal,21:24,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,650,6,Le Bardo,21:29,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,650,7,Erraoudha,21:35,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,650,8,Mellassine,21:37,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,650,9,Sayda Manoubia,21:39,2025-09-01,2026-06-30,all
+D,hiver_2025_2026,Goubaa→Tunis,650,10,Tunis,21:43,2025-09-01,2026-06-30,all

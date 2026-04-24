@@ -1,0 +1,25 @@
+line,station_order,station_name,station_name_ar,lat,lng,section
+D,1,Tunis,تونس,,,1
+D,2,Sayda Manoubia,السيدة المنوبية,,,1
+D,3,Mellassine,الملاسين,,,1
+D,4,Erraoudha,الروضة,,,1
+D,5,Le Bardo,باردو,,,1
+D,6,El Bortal,البورتال,,,1
+D,7,Manouba,منوبة,,,1
+D,8,Les Oranges,حي البرتقال,,,1
+D,9,Goubaa,القباعة,,,1
+D,10,Goubaa Ville,القباعة المدينة,,,1
+E,1,Tunis,تونس,,,1
+E,2,Sayda Manoubia,السيدة المنوبية,,,1
+E,3,Ennajeh,النجاح,,,1
+E,4,Etayaran,الطيران,,,1
+E,5,Ezzouhour 2,الزهور 2,,,1
+E,6,El Hrayria,الحريرية,,,1
+E,7,Bougatfa,بوقطفة,,,1
+A,1,Tunis Ville,تونس المدينة,,,1
+A,2,Megrine,مقرين,,,1
+A,3,Rades,رادس,,,1
+A,4,Ezzahra,الزهراء,,,2
+A,5,Hammam Lif,حمام الأنف,,,2
+A,6,Borj Cedria,برج السدرية,,,3
+A,7,Erriadh,الرياض,,,3
